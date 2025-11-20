@@ -1,0 +1,44 @@
+.next-piece {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.next-piece h3 {
+  margin: 0 0 10px 0;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.next-piece-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.next-piece-row {
+  display: flex;
+  gap: 2px;
+}
+
+.next-piece-cell {
+  width: 25px;
+  height: 25px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .next-piece-cell {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .next-piece h3 {
+    font-size: 14px;
+  }
+}
